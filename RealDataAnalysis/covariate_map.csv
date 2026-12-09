@@ -1,0 +1,64 @@
+"term","variable","level","reference"
+"sexMale","sex","Male","Female"
+"RACEBlack","RACE","Black","White"
+"RACEAsian","RACE","Asian","White"
+"RACEOther","RACE","Other","White"
+"AGE18.to..25","AGE","18 to <25","55 to <65"
+"AGE25.to..35","AGE","25 to <35","55 to <65"
+"AGE35.to..45","AGE","35 to <45","55 to <65"
+"AGE45.to..55","AGE","45 to <55","55 to <65"
+"AGE65.to..75","AGE","65 to <75","55 to <65"
+"AGE75.","AGE","75+","55 to <65"
+"BMI..25","BMI","< 25","25 to <30"
+"BMI30.to..35","BMI","30 to <35","25 to <30"
+"BMI35.to..40","BMI","35 to <40","25 to <30"
+"BMI40.to..45","BMI","40 to <45","25 to <30"
+"BMI45.to..50","BMI","45 to <50","25 to <30"
+"BMI50.","BMI","50+","25 to <30"
+"ascitesYes","ascites","Yes","No"
+"cancerYes","cancer","Yes","No"
+"chfYes","chf","Yes","No"
+"chronic_conditionYes","chronic_condition","Yes","No"
+"copdYes","copd","Yes","No"
+"diabetesNon.insulin","diabetes","Non-insulin","No diagnosis"
+"diabetesInsulin","diabetes","Insulin","No diagnosis"
+"dialysisYes","dialysis","Yes","No"
+"functional_statusUnknown","functional_status","Unknown","Independent"
+"functional_statusNot.Independent","functional_status","Not Independent","Independent"
+"hypertensionYes","hypertension","Yes","No"
+"preop_sepsisSepsis","preop_sepsis","Sepsis","No"
+"preop_sepsisSevere.Sepsis","preop_sepsis","Severe Sepsis","No"
+"sleep_apneaYes","sleep_apnea","Yes","No"
+"smokerYes","smoker","Yes","No"
+"ventilatorYes","ventilator","Yes","No"
+"cpt_codeAbdominal.Hernia","cpt_code","Abdominal Hernia","Minor Hernia"
+"cpt_codeCarotid.Endarterectomy","cpt_code","Carotid Endarterectomy","Minor Hernia"
+"cpt_codeCreation..Re.siting..or.Closure.of.Ileostomy.or.Colostomy","cpt_code","Creation, Re-siting, or Closure of Ileostomy or Colostomy","Minor Hernia"
+"cpt_codeLaparoscopic.Anti.Reflux.and.Hiatal.Hernia.Surgery","cpt_code","Laparoscopic Anti-Reflux and Hiatal Hernia Surgery","Minor Hernia"
+"cpt_codeLaparoscopic.Appendectomy","cpt_code","Laparoscopic Appendectomy","Minor Hernia"
+"cpt_codeLaparoscopic.Cholecystectomy","cpt_code","Laparoscopic Cholecystectomy","Minor Hernia"
+"cpt_codeLaparoscopic.Colectomy","cpt_code","Laparoscopic Colectomy","Minor Hernia"
+"cpt_codeLaparoscopic.Hysterectomy","cpt_code","Laparoscopic Hysterectomy","Minor Hernia"
+"cpt_codeOpen.Appendectomy","cpt_code","Open Appendectomy","Minor Hernia"
+"cpt_codeOpen.Cholecystectomy","cpt_code","Open Cholecystectomy","Minor Hernia"
+"cpt_codeOpen.Colectomy","cpt_code","Open Colectomy","Minor Hernia"
+"cpt_codeOpen.Small.Bowel.Resection.or.Enterolysis","cpt_code","Open Small Bowel Resection or Enterolysis","Minor Hernia"
+"cpt_codeThyroidectomy","cpt_code","Thyroidectomy","Minor Hernia"
+"cpt_codeTotal.Abdominal.Hysterectomy","cpt_code","Total Abdominal Hysterectomy","Minor Hernia"
+"cpt_codeVaginal.Hysterectomy","cpt_code","Vaginal Hysterectomy","Minor Hernia"
+"cpt_codeOther","cpt_code","Other","Minor Hernia"
+"surgical_priorityUrgent.Emergent","surgical_priority","Urgent/Emergent","Elective"
+"flg_inpatientInpatient","flg_inpatient","Inpatient","Outpatient"
+"surgical_openOpen","surgical_open","Open","Min Invasive"
+"preop_benzo_fill","preop_benzo_fill",NA,NA
+"preop_benzo_pill","preop_benzo_pill",NA,NA
+"preop_benzo_special_count","preop_benzo_special_count",NA,NA
+"preop_benzo_pharm_count","preop_benzo_pharm_count",NA,NA
+"preop_benzo_prod_count","preop_benzo_prod_count",NA,NA
+"preop_benzo_rxlength_ave","preop_benzo_rxlength_ave",NA,NA
+"preop_gaba_fill","preop_gaba_fill",NA,NA
+"preop_gaba_pill","preop_gaba_pill",NA,NA
+"preop_gaba_special_count","preop_gaba_special_count",NA,NA
+"preop_gaba_pharm_count","preop_gaba_pharm_count",NA,NA
+"preop_gaba_prod_count","preop_gaba_prod_count",NA,NA
+"preop_gaba_rxlength_ave","preop_gaba_rxlength_ave",NA,NA
